@@ -1,0 +1,109 @@
+{
+  "pipeline": "NeoMCP Agent Failure Benchmark Pipeline",
+  "version": "v3-data-limited-stop",
+  "phases": [
+    {
+      "phase": "collection",
+      "description": "Raw scraped records from classified_records.jsonl (original collection)",
+      "input_file": "data/classified_records.jsonl",
+      "record_count": 2551,
+      "content_hash": "76342799e7a0733d45c90b3edf6ccf3a95b354803b716581b6a4f33d4e219645",
+      "synthetic_records": 0,
+      "notes": "Original collection had synthetic records removed in prior cleaning"
+    },
+    {
+      "phase": "merge",
+      "description": "Merge classified_records.jsonl + expansion_classified.jsonl (raw union, pre-dedup)",
+      "input_files": [
+        "data/classified_records.jsonl",
+        "data/expansion_classified.jsonl"
+      ],
+      "record_count": 5138,
+      "notes": "Simple concatenation of both pools"
+    },
+    {
+      "phase": "dedup_exact",
+      "description": "Exact dedup by content_hash OR user_query (exact match)",
+      "input_record_count": 5138,
+      "record_count": 4775,
+      "removed": 363,
+      "notes": "All synthetic records already filtered; content_hash normalized to SHA-256 of user_query utf-8"
+    },
+    {
+      "phase": "dedup_near",
+      "description": "Near-dedup using sentence-transformers all-MiniLM-L6-v2, cosine >= 0.85",
+      "input_record_count": 4775,
+      "record_count": 4589,
+      "removed": 186,
+      "notes": "Removes second+ occurrence of near-duplicate queries; uses sklearn cosine_similarity"
+    },
+    {
+      "phase": "classification",
+      "description": "Category assignment (api_integration, tool_misuse, etc.) and difficulty (easy/medium/hard)",
+      "input_record_count": 4589,
+      "category_availability": {
+        "api_integration": 1337,
+        "tool_misuse": 216,
+        "context_mismanagement": 107,
+        "configuration_errors": 144,
+        "error_handling": 1841,
+        "dependency_issues": 354,
+        "data_processing": 416,
+        "security_auth": 72,
+        "performance_hallucination": 72,
+        "workflow_orchestration": 30
+      },
+      "notes": "3 categories data-limited: security_auth (72), performance_hallucination (72), workflow_orchestration (30)"
+    },
+    {
+      "phase": "construction",
+      "description": "Per-category capped selection (max 100), difficulty rebalance, final near-dedup, ID assignment",
+      "output_file": "dataset/benchmark_dataset.jsonl",
+      "record_count": 874,
+      "category_counts": {
+        "api_integration": 100,
+        "configuration_errors": 100,
+        "context_mismanagement": 100,
+        "data_processing": 100,
+        "dependency_issues": 100,
+        "error_handling": 100,
+        "performance_hallucination": 72,
+        "security_auth": 72,
+        "tool_misuse": 100,
+        "workflow_orchestration": 30
+      },
+      "difficulty_counts": {
+        "easy": 270,
+        "medium": 430,
+        "hard": 174
+      },
+      "difficulty_distribution_pct": {
+        "easy": 30.9,
+        "medium": 49.2,
+        "hard": 19.9
+      },
+      "content_hash": "401751e1ccb10f87693e6a1dd221cc2ffd257322b1d3147c5cded8fa7e2f770a",
+      "synthetic_records": 0,
+      "id_format": "AGENT-FAIL-NNNN",
+      "id_first": "AGENT-FAIL-0001",
+      "id_last": "AGENT-FAIL-0874",
+      "near_dup_pairs_final": 0,
+      "difficulty_swaps": 24,
+      "data_limited_stop": true,
+      "deficit_categories": {
+        "security_auth": 72,
+        "performance_hallucination": 72,
+        "workflow_orchestration": 30
+      }
+    }
+  ],
+  "summary": {
+    "total_phases": 6,
+    "total_records_final": 874,
+    "data_limited_stop": true,
+    "zero_synthetic": true,
+    "zero_duplicates": true,
+    "zero_near_duplicates": true
+  },
+  "timestamp": "2026-06-18T12:32:55"
+}

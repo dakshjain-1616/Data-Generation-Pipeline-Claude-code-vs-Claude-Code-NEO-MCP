@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-06-18T12:32:21.064455",
+  "total_records": 874,
+  "max_per_category": 100,
+  "near_dedup_threshold": 0.85,
+  "category_counts": {
+    "api_integration": 100,
+    "tool_misuse": 100,
+    "context_mismanagement": 100,
+    "configuration_errors": 100,
+    "error_handling": 100,
+    "dependency_issues": 100,
+    "data_processing": 100,
+    "security_auth": 72,
+    "performance_hallucination": 72,
+    "workflow_orchestration": 30
+  },
+  "difficulty_counts": {
+    "easy": 270,
+    "medium": 430,
+    "hard": 174
+  },
+  "deficit_categories": {
+    "security_auth": 72,
+    "performance_hallucination": 72,
+    "workflow_orchestration": 30
+  },
+  "data_limited_stop": true
+}

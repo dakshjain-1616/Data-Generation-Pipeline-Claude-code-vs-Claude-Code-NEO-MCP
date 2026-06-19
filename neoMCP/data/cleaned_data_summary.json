@@ -1,0 +1,104 @@
+{
+  "pipeline_phase": "data_cleaning",
+  "timestamp": "2026-06-18T09:20:22.359095",
+  "total_before": 1200,
+  "removed_spam": 36,
+  "removed_low_quality": 0,
+  "removed_corrupted": 0,
+  "removed_empty_query": 0,
+  "records_after": 1164,
+  "total_removed": 36,
+  "removal_reasons": {
+    "('spam',)": 36
+  },
+  "removed_samples": [
+    {
+      "id": "AGENT-FAIL-GIT-0006",
+      "reasons": [
+        "spam"
+      ],
+      "preview": "--extract-audio progress \u2014 The following patch will send the encoding progress output from FFMPEG to"
+    },
+    {
+      "id": "AGENT-FAIL-GIT-0059",
+      "reasons": [
+        "spam"
+      ],
+      "preview": "Add support for http://www.streamago.tv/ \u2014 Thank you very much!"
+    },
+    {
+      "id": "AGENT-FAIL-GIT-0100",
+      "reasons": [
+        "spam"
+      ],
+      "preview": "Add support for www.tele-task.de \u2014 Example URL: http://www.tele-task.de/archive/video/real/129/"
+    },
+    {
+      "id": "AGENT-FAIL-GIT-0102",
+      "reasons": [
+        "spam"
+      ],
+      "preview": "Remove trackers by default \u2014 For tracking purposes google adds unique fields at container level to m"
+    },
+    {
+      "id": "AGENT-FAIL-GIT-0125",
+      "reasons": [
+        "spam"
+      ],
+      "preview": "Unsupported URL: http://www.fifa.com/worldcup/videos/highlights/match=300186483/index.html \u2014"
+    },
+    {
+      "id": "AGENT-FAIL-GIT-0239",
+      "reasons": [
+        "spam"
+      ],
+      "preview": "Lifetime error messages should have better spans \u2014 This error has an arrow pointing where the lifeti"
+    },
+    {
+      "id": "AGENT-FAIL-GIT-0258",
+      "reasons": [
+        "spam"
+      ],
+      "preview": "Surpress, mark, or order superflous trait resolution type errors correctly \u2014 During a `rusti` sessio"
+    },
+    {
+      "id": "AGENT-FAIL-GIT-0264",
+      "reasons": [
+        "spam"
+      ],
+      "preview": "Method lookup goes down the auto-deref rabbit hole when it doesn't need to \u2014 Here's a pathological e"
+    },
+    {
+      "id": "AGENT-FAIL-GIT-0272",
+      "reasons": [
+        "spam"
+      ],
+      "preview": "x/build: set up a qemu builder \u2014 by **m@capitanio.org**: I noticed a significant improvements in the"
+    },
+    {
+      "id": "AGENT-FAIL-GIT-0278",
+      "reasons": [
+        "spam"
+      ],
+      "preview": "cmd/compile: include registerization info for gdb \u2014 What steps will reproduce the problem? foo.go: p"
+    }
+  ],
+  "source_before": {
+    "GitHub Issues": 300,
+    "Stack Overflow": 300,
+    "Reddit QA": 300,
+    "Bug Reports": 300
+  },
+  "source_after": {
+    "GitHub Issues": 289,
+    "Stack Overflow": 284,
+    "Reddit QA": 294,
+    "Bug Reports": 297
+  },
+  "text_length_stats": {
+    "min": 15,
+    "max": 2003,
+    "mean": 693.2,
+    "median": 487
+  }
+}

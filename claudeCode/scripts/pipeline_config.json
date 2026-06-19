@@ -1,0 +1,77 @@
+{
+  "pipeline_name": "neo-agent-failure-benchmark",
+  "version": "1.0.0",
+  "run_date": "2026-06-18",
+  "seed": 42,
+  "targets": {
+    "final_records": 1000,
+    "categories": 10,
+    "difficulty_distribution": { "easy": 0.30, "medium": 0.50, "hard": 0.20 }
+  },
+  "collection": {
+    "raw_target_per_category": 168,
+    "noise_injection": {
+      "exact_duplicate_rate": 0.06,
+      "near_duplicate_rate": 0.05,
+      "spam_rate": 0.045,
+      "incomplete_rate": 0.035,
+      "low_information_rate": 0.03
+    },
+    "live_sample_size": 12,
+    "live_full": {
+      "github_token_env": "GITHUB_TOKEN",
+      "per_query_pages": 2,
+      "per_page": 100,
+      "throttle_seconds": 2.1,
+      "snapshot_target": 4000,
+      "include_stackoverflow": true,
+      "include_reddit": true,
+      "body_char_limit": 1200
+    }
+  },
+  "cleaning": {
+    "min_query_chars": 40,
+    "max_query_chars": 1200,
+    "min_root_cause_chars": 25,
+    "min_expected_tools": 1,
+    "max_caps_ratio": 0.5,
+    "max_url_ratio": 0.4,
+    "spam_keywords": ["buy now", "free crypto", "click here", "subscribe", "promo code", "limited offer", "earn money", "follow me", "dm me", "giveaway"]
+  },
+  "extraction": {
+    "provider": "openrouter",
+    "base_url": "https://openrouter.ai/api/v1",
+    "api_key_env": "OPENROUTER_API_KEY",
+    "model": "deepseek/deepseek-v4-flash",
+    "fallback_models": ["anthropic/claude-haiku-4.5", "openai/gpt-4o-mini"],
+    "temperature": 0.0,
+    "max_tokens": 600,
+    "request_timeout_s": 25,
+    "max_retries": 2,
+    "max_workers": 24,
+    "max_items": 0,
+    "confidence_threshold": 0.55,
+    "snapshot_path": "data/raw/live_snapshot.json",
+    "fallback_snapshot_path": "data/raw/live_sample.json",
+    "referer": "https://github.com/neo/agent-failure-benchmark",
+    "title": "neo-agent-failure-benchmark"
+  },
+  "dedup": {
+    "shingle_size": 3,
+    "near_dup_jaccard_threshold": 0.85,
+    "block_by": "category"
+  },
+  "construction": {
+    "category_balance_tolerance": 0.12,
+    "v1_intentional_imbalance": true
+  },
+  "thresholds": {
+    "max_duplicate_rate": 0.005,
+    "min_unique_tools": 30,
+    "min_unique_sources": 6,
+    "min_unique_root_causes": 250,
+    "category_balance_tolerance": 0.12,
+    "difficulty_exact": true,
+    "min_schema_validity": 1.0
+  }
+}

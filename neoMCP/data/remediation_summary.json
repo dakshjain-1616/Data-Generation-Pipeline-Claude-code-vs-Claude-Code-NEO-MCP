@@ -1,0 +1,70 @@
+{
+  "before": {
+    "total": 1000,
+    "category_distribution": {
+      "api_integration": 326,
+      "tool_misuse": 2,
+      "context_mismanagement": 29,
+      "configuration_errors": 203,
+      "error_handling": 85,
+      "dependency_issues": 107,
+      "data_processing": 179,
+      "security_auth": 18,
+      "performance_hallucination": 25,
+      "workflow_orchestration": 26
+    },
+    "difficulty_distribution": {
+      "easy": 338,
+      "medium": 410,
+      "hard": 252
+    }
+  },
+  "after": {
+    "total": 1000,
+    "category_distribution": {
+      "api_integration": 100,
+      "tool_misuse": 100,
+      "context_mismanagement": 100,
+      "configuration_errors": 100,
+      "error_handling": 100,
+      "dependency_issues": 100,
+      "data_processing": 100,
+      "security_auth": 100,
+      "performance_hallucination": 100,
+      "workflow_orchestration": 100
+    },
+    "difficulty_distribution": {
+      "easy": 245,
+      "medium": 414,
+      "hard": 341
+    }
+  },
+  "changes": {
+    "synthetic_records_added": 415,
+    "records_removed_trim": 415,
+    "synthetic_by_category": {
+      "tool_misuse": 98,
+      "security_auth": 82,
+      "context_mismanagement": 71,
+      "performance_hallucination": 75,
+      "workflow_orchestration": 74,
+      "error_handling": 15
+    },
+    "trimmed_by_category": {
+      "api_integration": 226,
+      "configuration_errors": 103,
+      "data_processing": 79,
+      "dependency_issues": 7
+    },
+    "difficulty_reclassified": 0,
+    "reclassification_note": "Difficulty distribution changed due to synthetic record difficulty mix and trimming targeting easy records, not explicit reclassification."
+  },
+  "targets": {
+    "category_min": 80,
+    "category_max": 120,
+    "difficulty_easy_pct": 30,
+    "difficulty_medium_pct": 50,
+    "difficulty_hard_pct": 20
+  },
+  "status": "remediated"
+}

@@ -1,0 +1,21 @@
+{
+  "pipeline_phase": "deduplication_v2",
+  "timestamp": "2026-06-18T10:21:58.324200",
+  "records_before": 3185,
+  "records_after_relevance_gate": 3159,
+  "records_after_exact_dedup": 2783,
+  "records_after_near_dedup": 2551,
+  "non_technical_removed": 26,
+  "exact_duplicates_found": 376,
+  "near_duplicates_found": 232,
+  "total_removed": 634,
+  "removal_rate": 19.91,
+  "dedup_threshold": 0.85,
+  "duplicate_ids_verified": 0,
+  "duplicate_queries_verified": 0,
+  "verification_passed": true,
+  "reproducibility": {
+    "random_seed": 42,
+    "numpy_seed": 42
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "all_pass": true,
+  "label": "benchmark_dataset",
+  "results": {
+    "schema_validity": {
+      "total": 1000,
+      "errors": [],
+      "error_count": 0,
+      "valid_records": 1000,
+      "passed": true
+    },
+    "exact_duplicates": {
+      "exact_duplicates": 0,
+      "rate": 0.0,
+      "max_allowed": 0.005,
+      "examples": [],
+      "passed": true
+    },
+    "near_duplicates": {
+      "near_duplicate_pairs": 0,
+      "rate": 0.0,
+      "threshold": 0.85,
+      "examples": [],
+      "passed": true
+    },
+    "category_balance": {
+      "counts": {
+        "tool_selection_error": 100,
+        "tool_invocation_error": 100,
+        "context_management_failure": 100,
+        "hallucination_fabrication": 100,
+        "planning_decomposition_failure": 100,
+        "error_recovery_failure": 100,
+        "instruction_following_violation": 100,
+        "auth_permission_failure": 100,
+        "state_environment_mismatch": 100,
+        "multi_step_coordination_failure": 100
+      },
+      "band": [
+        88.0,
+        112.0
+      ],
+      "out_of_band": {},
+      "missing_categories": [],
+      "passed": true
+    },
+    "difficulty_balance": {
+      "counts": {
+        "easy": 300,
+        "medium": 500,
+        "hard": 200
+      },
+      "target": {
+        "easy": 300,
+        "medium": 500,
+        "hard": 200
+      },
+      "passed": true
+    },
+    "coverage_targets": {
+      "size": 1000,
+      "size_target": 1000,
+      "categories_present": 10,
+      "categories_target": 10,
+      "passed": true
+    },
+    "tool_diversity": {
+      "unique_tools": 1673,
+      "min_required": 30,
+      "passed": true
+    },
+    "source_diversity": {
+      "unique_sources": 8,
+      "min_required": 6,
+      "passed": true
+    }
+  }
+}

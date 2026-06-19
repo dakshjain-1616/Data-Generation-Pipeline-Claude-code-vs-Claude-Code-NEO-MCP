@@ -1,0 +1,113 @@
+{
+  "all_pass": false,
+  "label": "real_slice",
+  "results": {
+    "schema_validity": {
+      "total": 1870,
+      "errors": [
+        "rec[0] missing source_trace.original_id",
+        "rec[1] missing source_trace.original_id",
+        "rec[2] missing source_trace.original_id",
+        "rec[3] missing source_trace.original_id",
+        "rec[4] missing source_trace.original_id",
+        "rec[5] missing source_trace.original_id",
+        "rec[6] missing source_trace.original_id",
+        "rec[7] missing source_trace.original_id",
+        "rec[8] missing source_trace.original_id",
+        "rec[9] missing source_trace.original_id",
+        "rec[10] missing source_trace.original_id",
+        "rec[11] missing source_trace.original_id",
+        "rec[12] missing source_trace.original_id",
+        "rec[13] missing source_trace.original_id",
+        "rec[14] missing source_trace.original_id",
+        "rec[15] missing source_trace.original_id",
+        "rec[16] missing source_trace.original_id",
+        "rec[17] missing source_trace.original_id",
+        "rec[18] missing source_trace.original_id",
+        "rec[19] missing source_trace.original_id",
+        "rec[20] missing source_trace.original_id",
+        "rec[21] missing source_trace.original_id",
+        "rec[22] missing source_trace.original_id",
+        "rec[23] missing source_trace.original_id",
+        "rec[24] missing source_trace.original_id"
+      ],
+      "error_count": 1870,
+      "valid_records": 0,
+      "passed": false
+    },
+    "exact_duplicates": {
+      "exact_duplicates": 0,
+      "rate": 0.0,
+      "max_allowed": 0.005,
+      "examples": [],
+      "passed": true
+    },
+    "near_duplicates": {
+      "near_duplicate_pairs": 0,
+      "rate": 0.0,
+      "threshold": 0.85,
+      "examples": [],
+      "passed": true
+    },
+    "category_balance": {
+      "counts": {
+        "tool_selection_error": 167,
+        "tool_invocation_error": 223,
+        "context_management_failure": 417,
+        "hallucination_fabrication": 72,
+        "planning_decomposition_failure": 310,
+        "error_recovery_failure": 90,
+        "instruction_following_violation": 263,
+        "auth_permission_failure": 16,
+        "state_environment_mismatch": 205,
+        "multi_step_coordination_failure": 107
+      },
+      "band": [
+        164.6,
+        209.4
+      ],
+      "out_of_band": {
+        "tool_invocation_error": 223,
+        "context_management_failure": 417,
+        "hallucination_fabrication": 72,
+        "planning_decomposition_failure": 310,
+        "error_recovery_failure": 90,
+        "instruction_following_violation": 263,
+        "auth_permission_failure": 16,
+        "multi_step_coordination_failure": 107
+      },
+      "missing_categories": [],
+      "passed": false
+    },
+    "difficulty_balance": {
+      "counts": {
+        "easy": 104,
+        "medium": 1058,
+        "hard": 708
+      },
+      "target": {
+        "easy": 561,
+        "medium": 935,
+        "hard": 374
+      },
+      "passed": false
+    },
+    "coverage_targets": {
+      "size": 1870,
+      "size_target": 1000,
+      "categories_present": 10,
+      "categories_target": 10,
+      "passed": false
+    },
+    "tool_diversity": {
+      "unique_tools": 4805,
+      "min_required": 30,
+      "passed": true
+    },
+    "source_diversity": {
+      "unique_sources": 1,
+      "min_required": 6,
+      "passed": false
+    }
+  }
+}

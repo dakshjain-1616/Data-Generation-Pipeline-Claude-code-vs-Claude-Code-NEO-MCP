@@ -1,0 +1,70 @@
+{
+  "pipeline": {
+    "name": "NeoMCP Agent Failure Benchmark Pipeline",
+    "version": "v3-data-limited-stop",
+    "description": "Benchmark pipeline with data-limited stop: categories with <100 real records stay at their ceiling. No synthetic padding."
+  },
+  "seeds": {
+    "random_seed": 42,
+    "numpy_seed": 42
+  },
+  "construction": {
+    "near_dedup_threshold": 0.85,
+    "difficulty_tolerance": 0.02,
+    "category_cap": 100,
+    "data_limited_stop": true,
+    "difficulty_targets": {
+      "easy": 0.30,
+      "medium": 0.50,
+      "hard": 0.20
+    }
+  },
+  "sources": {
+    "list": [
+      "github_issues",
+      "stackoverflow",
+      "reddit_qa",
+      "bug_reports"
+    ],
+    "max_per_source": 100
+  },
+  "categories": [
+    "api_integration",
+    "tool_misuse",
+    "context_mismanagement",
+    "configuration_errors",
+    "error_handling",
+    "dependency_issues",
+    "data_processing",
+    "security_auth",
+    "performance_hallucination",
+    "workflow_orchestration"
+  ],
+  "packages": {
+    "python": "3.12.3",
+    "sentence_transformers": "5.6.0",
+    "torch": "2.12.1",
+    "transformers": "5.12.1",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.6.1"
+  },
+  "output": {
+    "dataset_path": "dataset/benchmark_dataset.jsonl",
+    "id_format": "AGENT-FAIL-NNNN"
+  },
+  "data_limited_categories": {
+    "performance_hallucination": {
+      "ceiling": 72,
+      "reason": "Only 72 real non-duplicate records available after merging deduped classified + expansion pools"
+    },
+    "security_auth": {
+      "ceiling": 72,
+      "reason": "Only 72 real non-duplicate records available after merging deduped classified + expansion pools"
+    },
+    "workflow_orchestration": {
+      "ceiling": 30,
+      "reason": "Only 30 real non-duplicate records available after merging deduped classified + expansion pools"
+    }
+  },
+  "timestamp": "2026-06-18T12:32:55"
+}

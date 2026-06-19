@@ -1,0 +1,44 @@
+# ─── IDE / Editor tools ─────────────────────────────────────────────────────
+.kilo/
+.DS_Store
+Thumbs.db
+
+# ─── Secrets / credentials ──────────────────────────────────────────────────
+.env
+.env.*
+*.key
+*.pem
+*.token
+secrets.json
+**/credentials*.json
+.openrouter*
+.github_token
+**/.claude/settings.local.json
+
+# ─── Python ─────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+venv/
+.venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# ─── Logs ───────────────────────────────────────────────────────────────────
+*.log
+scripts/*.log
+
+# ─── neoMCP: intermediate pipeline data ─────────────────────────────────────
+# Large JSONL files (1–5 MB each) are scraped/intermediate — regenerable.
+# JSON summary files (<7 KB each) are kept as pipeline audit trail.
+# Final dataset (dataset/benchmark_dataset.jsonl) is also kept.
+neoMCP/data/*.jsonl
+
+# ─── claudeCode: see claudeCode/.gitignore for per-folder rules ─────────────
+# (raw/, cleaned/, deduped/, classified/, real/ and bulky dataset variants
+#  are already excluded there; no duplication needed here)

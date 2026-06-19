@@ -1,0 +1,95 @@
+[
+  {
+    "schema_fields": [
+      "id",
+      "category",
+      "difficulty",
+      "user_query",
+      "root_cause",
+      "expected_tools",
+      "evaluation_criteria",
+      "success_conditions",
+      "metadata",
+      "source_trace"
+    ],
+    "sample": {
+      "id": "AGENT-FAIL-GIT-0000",
+      "category": "unclassified",
+      "difficulty": "medium",
+      "user_query": "Output file size with -s or -g \u2014 Was: http://bitbucket.org/rg3/youtube-dl/issue/141/ If the file size was outputted it would be possible to script youtube-dl to test if the current video the the harddrive is in the best possible quality. It happens that Youtube re-encode videos, and with higher resolution, so being able to extract the file size from youtube-dl would be very useful. File size in bytes would be preferred.",
+      "root_cause": "",
+      "expected_tools": [],
+      "evaluation_criteria": [],
+      "success_conditions": [],
+      "metadata": {
+        "source_type": "GitHub Issues",
+        "source_name": "github_issues",
+        "collection_date": "2026-06-18T09:18:36.965545",
+        "version": "1.0"
+      },
+      "source_trace": "github_issues::youtube-dl::#393061"
+    }
+  },
+  {
+    "schema_fields": [
+      "id",
+      "category",
+      "difficulty",
+      "user_query",
+      "root_cause",
+      "expected_tools",
+      "evaluation_criteria",
+      "success_conditions",
+      "metadata",
+      "source_trace"
+    ],
+    "sample": {
+      "id": "AGENT-FAIL-GIT-0001",
+      "category": "unclassified",
+      "difficulty": "medium",
+      "user_query": "Create a php API and demo page \u2014 youtube-dl is often embedded by php applications. There should be an example php page included, with the following features: - Enter URLs and execute youtube-dl (in the background) - Show progress of youtube-dl instances - Offer a way to abort youtube-dl - Allow to download files from the webhost's temporary directory - Offer conversion to mp3/aac/ogg vorbis This may require an additional output option in youtube-dl, for example the ability to output JSON sentences.",
+      "root_cause": "",
+      "expected_tools": [],
+      "evaluation_criteria": [],
+      "success_conditions": [],
+      "metadata": {
+        "source_type": "GitHub Issues",
+        "source_name": "github_issues",
+        "collection_date": "2026-06-18T09:18:36.965919",
+        "version": "1.0"
+      },
+      "source_trace": "github_issues::youtube-dl::#1637737"
+    }
+  },
+  {
+    "schema_fields": [
+      "id",
+      "category",
+      "difficulty",
+      "user_query",
+      "root_cause",
+      "expected_tools",
+      "evaluation_criteria",
+      "success_conditions",
+      "metadata",
+      "source_trace"
+    ],
+    "sample": {
+      "id": "AGENT-FAIL-GIT-0002",
+      "category": "unclassified",
+      "difficulty": "medium",
+      "user_query": "integrate template \"special sequences\" in help output \u2014 like in http://rg3.github.com/youtube-dl/documentation.html#d7",
+      "root_cause": "",
+      "expected_tools": [],
+      "evaluation_criteria": [],
+      "success_conditions": [],
+      "metadata": {
+        "source_type": "GitHub Issues",
+        "source_name": "github_issues",
+        "collection_date": "2026-06-18T09:18:36.966049",
+        "version": "1.0"
+      },
+      "source_trace": "github_issues::youtube-dl::#1639054"
+    }
+  }
+]

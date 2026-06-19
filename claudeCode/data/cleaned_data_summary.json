@@ -1,0 +1,20 @@
+{
+  "pipeline_stage": "cleaning",
+  "run_date": "2026-06-18",
+  "input_records": 1876,
+  "kept_records": 1872,
+  "removed_records": 4,
+  "removal_reasons": {
+    "low_information": 3,
+    "spam": 1
+  },
+  "detection_quality": {
+    "injected_dirty_records": 0,
+    "true_positives": 0,
+    "false_positives": 4,
+    "false_negatives": 0,
+    "precision": 0.0,
+    "recall": 1.0,
+    "note": "Cleaners detect defects heuristically; the injected labels are used only to score detection, never to drive removal."
+  }
+}

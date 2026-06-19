@@ -1,0 +1,81 @@
+{
+  "pipeline_phase": "data_collection_v2",
+  "timestamp": "2026-06-18T10:15:44.908041",
+  "total_records": 2600,
+  "typed_source_trace": 2600,
+  "has_content_hash": 2600,
+  "source_stats": {
+    "github_issues": {
+      "dataset_id": "sharjeelyunus/github-issues-dataset",
+      "source_type": "GitHub Issues",
+      "records_collected": 1000,
+      "records_skipped": 0,
+      "skip_reasons": {},
+      "sample_ids": [
+        "AGENT-FAIL-GIT-0000",
+        "AGENT-FAIL-GIT-0001",
+        "AGENT-FAIL-GIT-0002",
+        "AGENT-FAIL-GIT-0003",
+        "AGENT-FAIL-GIT-0004"
+      ]
+    },
+    "stackoverflow": {
+      "dataset_id": "pacovaldez/stackoverflow-questions",
+      "source_type": "Stack Overflow",
+      "records_collected": 1000,
+      "records_skipped": 0,
+      "skip_reasons": {},
+      "sample_ids": [
+        "AGENT-FAIL-STA-0000",
+        "AGENT-FAIL-STA-0001",
+        "AGENT-FAIL-STA-0002",
+        "AGENT-FAIL-STA-0003",
+        "AGENT-FAIL-STA-0004"
+      ]
+    },
+    "reddit_qa": {
+      "dataset_id": "pinecone/reddit-qa",
+      "source_type": "Reddit QA",
+      "records_collected": 600,
+      "records_skipped": 1567,
+      "skip_reasons": {
+        "off_topic_subreddit:AskAnAmerican": 296,
+        "off_topic_subreddit:AskOldPeople": 269,
+        "off_topic_subreddit:AskReddit": 228,
+        "off_topic_subreddit:AskScience": 175,
+        "off_topic_subreddit:NoStupidQuestions": 149,
+        "non_technical_content": 136,
+        "off_topic_subreddit:AskComputerScience": 119,
+        "off_topic_subreddit:AskProgramming": 74,
+        "off_topic_subreddit:ask": 64,
+        "off_topic_subreddit:AskDocs": 29
+      },
+      "sample_ids": [
+        "AGENT-FAIL-RED-0001",
+        "AGENT-FAIL-RED-0002",
+        "AGENT-FAIL-RED-0003",
+        "AGENT-FAIL-RED-0004",
+        "AGENT-FAIL-RED-0005"
+      ]
+    },
+    "bug_reports": {
+      "dataset_id": "av9ash/multilingual_bug_reports_with_translations",
+      "source_type": "Bug Reports",
+      "records_collected": 0,
+      "records_skipped": 1288,
+      "skip_reasons": {
+        "translation_required": 1288
+      },
+      "sample_ids": []
+    }
+  },
+  "records_by_type": {
+    "GitHub Issues": 1000,
+    "Stack Overflow": 1000,
+    "Reddit QA": 600
+  },
+  "reproducibility": {
+    "random_seed": 42,
+    "numpy_seed": 42
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "pipeline_stage": "construction_v1",
+  "run_date": "2026-06-18",
+  "seed": 43,
+  "pipeline_config": {
+    "seed_root": 42,
+    "difficulty_targets": {
+      "easy": 300,
+      "medium": 500,
+      "hard": 200
+    },
+    "selection_method": "difficulty_quota_naive (category-agnostic)",
+    "deterministic_controls": [
+      "fixed seed per stage",
+      "stable sort + seeded shuffle",
+      "no wallclock timestamps (run_date is config-fixed)",
+      "content-hash identity",
+      "ordered category/template iteration"
+    ]
+  },
+  "v1_size": 1000,
+  "reserve_size": 2231,
+  "v1_by_category": {
+    "tool_invocation_error": 138,
+    "tool_selection_error": 101,
+    "context_management_failure": 183,
+    "instruction_following_violation": 160,
+    "hallucination_fabrication": 64,
+    "planning_decomposition_failure": 136,
+    "state_environment_mismatch": 96,
+    "error_recovery_failure": 67,
+    "auth_permission_failure": 17,
+    "multi_step_coordination_failure": 38
+  },
+  "v1_by_difficulty": {
+    "easy": 300,
+    "medium": 500,
+    "hard": 200
+  }
+}

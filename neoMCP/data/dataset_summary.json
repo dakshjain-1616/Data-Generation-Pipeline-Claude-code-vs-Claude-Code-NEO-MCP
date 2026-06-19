@@ -1,0 +1,59 @@
+{
+  "pipeline_phase": "final_remediated",
+  "timestamp": "2026-06-18T10:00:00",
+  "total_records": 1000,
+  "category_distribution": {
+    "api_integration": 100,
+    "tool_misuse": 100,
+    "context_mismanagement": 100,
+    "configuration_errors": 100,
+    "error_handling": 100,
+    "dependency_issues": 100,
+    "data_processing": 100,
+    "security_auth": 100,
+    "performance_hallucination": 100,
+    "workflow_orchestration": 100
+  },
+  "difficulty_distribution": {
+    "easy": 245,
+    "medium": 414,
+    "hard": 341
+  },
+  "source_distribution": {
+    "Bug Reports": 131,
+    "GitHub Issues": 148,
+    "Reddit QA": 146,
+    "Stack Overflow": 160,
+    "remediation": 415
+  },
+  "tool_diversity": 35,
+  "top_tools": [
+    ["python_interpreter", 334],
+    ["docker_compose", 299],
+    ["make", 285],
+    ["shell_command", 253],
+    ["file_editor", 253],
+    ["curl", 198],
+    ["api_request", 192],
+    ["python", 161],
+    ["docker", 161],
+    ["kubectl", 156],
+    ["redis", 146],
+    ["postgres", 146],
+    ["web_search", 129],
+    ["pandas", 125],
+    ["pip_install", 103],
+    ["npm_install", 101],
+    ["airflow", 100],
+    ["openssl", 100],
+    ["requests_library", 99],
+    ["bash", 98],
+    ["code_executor", 87],
+    ["jwt", 82],
+    ["git_operations", 58],
+    ["database_query", 26],
+    ["ssh", 20]
+  ],
+  "synthetic_records": 415,
+  "schema_errors": 0
+}

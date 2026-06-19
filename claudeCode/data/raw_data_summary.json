@@ -1,0 +1,24 @@
+{
+  "pipeline_stage": "collection_live_extract",
+  "run_date": "2026-06-18",
+  "total_raw_records": 1876,
+  "snapshot_items": 2000,
+  "dropped_low_confidence": 124,
+  "extraction_provider": "openrouter:deepseek/deepseek-v4-flash",
+  "by_category": {
+    "tool_selection_error": 169,
+    "planning_decomposition_failure": 310,
+    "instruction_following_violation": 263,
+    "context_management_failure": 420,
+    "state_environment_mismatch": 205,
+    "multi_step_coordination_failure": 107,
+    "tool_invocation_error": 224,
+    "error_recovery_failure": 90,
+    "hallucination_fabrication": 72,
+    "auth_permission_failure": 16
+  },
+  "by_source_type": {
+    "github_issue": 1876
+  },
+  "note": "Records derived from REAL scraped issues; user_query/root_cause are extracted from source text. Real-data builds are reproducible against the frozen snapshot, not a seed."
+}

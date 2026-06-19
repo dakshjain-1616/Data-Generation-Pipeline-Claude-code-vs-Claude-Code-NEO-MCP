@@ -1,0 +1,27 @@
+{
+  "pipeline_stage": "classification",
+  "run_date": "2026-06-18",
+  "records": 1870,
+  "classifier_agreement": 0.6128,
+  "difficulty_reassigned": 4,
+  "by_category": {
+    "tool_selection_error": 167,
+    "planning_decomposition_failure": 310,
+    "instruction_following_violation": 263,
+    "context_management_failure": 417,
+    "state_environment_mismatch": 205,
+    "multi_step_coordination_failure": 107,
+    "tool_invocation_error": 223,
+    "error_recovery_failure": 90,
+    "hallucination_fabrication": 72,
+    "auth_permission_failure": 16
+  },
+  "by_difficulty": {
+    "medium": 1058,
+    "hard": 708,
+    "easy": 104
+  },
+  "by_source_type": {
+    "github_issue": 1870
+  }
+}

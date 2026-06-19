@@ -1,0 +1,68 @@
+# ───────────────────────────────────────────────────────────────────
+# Secrets / credentials — NEVER commit (GitHub PAT, OpenRouter key, etc.)
+# ───────────────────────────────────────────────────────────────────
+.env
+.env.*
+*.key
+*.pem
+*.token
+secrets.json
+**/credentials*.json
+.openrouter*
+.github_token
+.claude/settings.local.json
+
+# ───────────────────────────────────────────────────────────────────
+# Python
+# ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ───────────────────────────────────────────────────────────────────
+# Logs & scratch
+# ───────────────────────────────────────────────────────────────────
+*.log
+/tmp/
+scripts/*.log
+
+# ───────────────────────────────────────────────────────────────────
+# Pipeline intermediate data (regenerable by re-running the pipeline)
+# AND scraped third-party content (licensing / PII — must not be committed)
+# ───────────────────────────────────────────────────────────────────
+data/raw/
+data/cleaned/
+data/deduped/
+data/classified/
+data/real/
+data/reserve_pool.jsonl
+
+# Intermediate / bulky dataset stages (regenerable; .real holds scraped text)
+dataset/benchmark_dataset.v1.jsonl
+dataset/benchmark_dataset.real.jsonl
+
+# ───────────────────────────────────────────────────────────────────
+# Committed deliverables (kept on purpose — listed here for clarity):
+#   plans/plan.md
+#   data/raw_data_summary.json
+#   data/cleaned_data_summary.json
+#   dataset/benchmark_dataset.jsonl            (final, real-grounded)
+#   dataset/benchmark_dataset.synthetic.jsonl  (deterministic variant)
+#   reports/*.md  +  reports/metrics/*.json
+#   scripts/*.py  scripts/*.sh  scripts/pipeline_config.json
+# (These live outside the ignore patterns above, so they ARE tracked.)
+# ───────────────────────────────────────────────────────────────────
+
+# OS cruft
+.DS_Store
+Thumbs.db
